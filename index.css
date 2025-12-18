@@ -1,0 +1,17 @@
+.static{
+border: 3px solid red;
+position: static;
+top: 10px;
+background-color: aqua;
+font-size: larger;
+font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+text-align: center;
+text-shadow: 2px;
+text-transform: capitalize;
+font-weight: bold;
+padding: 5px;
+}
+.position{
+background-image: url(./micky\ mouse.jpg);
+background-size: cover;
+}
